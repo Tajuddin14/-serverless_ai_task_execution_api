@@ -1,6 +1,6 @@
 # Serverless AI Task Execution API
 
-Interview-ready AWS serverless project built with Python. It exposes a REST endpoint through API Gateway, executes task-processing logic in AWS Lambda, and logs every request to CloudWatch using structured JSON logs.
+AWS serverless project built with Python. It exposes a REST endpoint through API Gateway, executes task-processing logic in AWS Lambda, and logs every request to CloudWatch using structured JSON logs.
 
 ## Project Objective
 
